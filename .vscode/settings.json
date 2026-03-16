@@ -1,0 +1,14 @@
+{
+  "dart.flutterSdkPath": "/Users/tnd/Downloads/flutter",
+  "cSpell.enabled": false,
+  "java.import.exclusions": [
+    "**/android",
+    "**/android/**",
+    "**/ios",
+    "**/ios/**",
+    "**/.dart_tool",
+    "**/build"
+  ],
+  "java.project.importOnFirstTimeStartup": "disabled",
+  "cmake.sourceDirectory": "/Users/ireneancilla/Work/mypi_e_checklist/linux"
+}
